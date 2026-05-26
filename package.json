@@ -1,0 +1,39 @@
+{
+  "name": "nexusai-orchestrator",
+  "version": "2.4.0",
+  "description": "Multi-Agent AI Orchestration Platform powered by MiMo Models — autonomous code generation, review, testing, and deployment pipelines",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "agents": "node src/agents/orchestrator.js",
+    "benchmark": "node src/core/benchmark.js",
+    "pipeline": "node src/core/pipeline.js",
+    "test": "node --test src/**/*.test.js"
+  },
+  "keywords": [
+    "ai-agent",
+    "orchestration",
+    "mimo",
+    "multi-agent",
+    "code-generation",
+    "autonomous-coding",
+    "pipeline"
+  ],
+  "author": "Syahrul Azhar <syahrulazhar751@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.77.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "p-queue": "^8.0.1",
+    "zod": "^3.23.0",
+    "dotenv": "^16.4.0",
+    "winston": "^3.14.0",
+    "pino": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
